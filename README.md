@@ -84,4 +84,5 @@ ma_step(automata, 2);
 uint64_t const *output = ma_get_output(automata[0]);
 ```
 
-This library provides a complete framework for simulating interconnected Moore automata with robust memory management and synchronous execution.
+This library provides a complete framework for simulating interconnected Moore automata with robust memory management and synchronous execution. This project is part of the university curriculum, and the files `ma_example.c`, `ma.h`, `memory_tests.h`, and `memory_tests.c` were provided by the university.
+
